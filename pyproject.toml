@@ -22,8 +22,8 @@ classifiers = [
     "Topic :: Software Development :: Quality Assurance",
 ]
 dependencies = [
-    "httpx==0.28.1",
-    "python-dotenv==1.2.3",
+    "httpx==0.29.0",
+    "python-dotenv==1.2.4",
 ]
 
 [project.urls]
@@ -36,12 +36,12 @@ tuvok = "tuvok.cli:main"
 
 [dependency-groups]
 dev = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "respx==0.23.1",
 ]
 
 [build-system]
-requires = ["hatchling==1.32.4"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
