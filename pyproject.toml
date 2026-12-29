@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "httpx==0.28.1",
-    "python-dotenv==1.2.3",
+    "python-dotenv==1.2.4",
 ]
 
 [project.urls]
@@ -41,7 +41,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["hatchling==1.32.4"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
